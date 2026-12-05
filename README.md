@@ -1,8 +1,8 @@
 # news-image-20261204 — The World in One Day
 
-[![make.fun bounty](https://make.fun/bounty/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
-[![rank](https://make.fun/bounty/news-image-20261204/baburousaburo-a11y/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
-[![reward](https://make.fun/bounty/news-image-20261204/baburousaburo-a11y/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/baburousaburo-a11y/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/baburousaburo-a11y/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 Entry for the [make.fun bounty **news-image-20261204**](https://make.fun/bounty/news-image-20261204)
 — *"Sum up 4 December's world news in one image"* ($100, Code).
